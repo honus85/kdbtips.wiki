@@ -7,7 +7,7 @@
 |------------------------|---------------|-------------|-------|-------|
 | `select * from x; `      | `select from x `| `x`           |       |       |
 | `select count(*) from x` | `count x`       |             |       |       |
-| select c1 from x where y like '%xyz%'  |  select c1 from x where y like '*xyz*'              |             |       |       | 
+| `select c1 from x where y like '%xyz%' ` | ` select c1 from x where y like '\*xyz\*' `<br />  ` select c1 from x where y = ` xyz `           |             |       |       | 
 |                        |               |             |       |       | 
 |                        |               |             |       |       | 
 |                        |               |             |       |       | 
