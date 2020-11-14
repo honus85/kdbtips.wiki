@@ -7,7 +7,7 @@
 |------------------------|---------------|-------------|-------|-------|
 | `select * from x; `      | `select from x `| `x`           |       |       |
 | `select count(*) from x` | `count x`       |             |       |       |
-| `select c1 from x where y like '%xyz%' ` | ` select c1 from x where y like '\*xyz\*' `<br />  <code> select c1 from x where y =`xyz <code>           |             |       |If string us to be matched always use like keyword, equals operator will work for other types       | 
+| `select c1 from x where y like '%xyz%' ` | ` select c1 from x where y like "*xyz*" `<br />  <code> select c1 from x where y =`xyz <code>           |             |       |If string is to be matched always use like keyword, note the double quotes. Equals operator will work for other types       | 
 |                        |               |             |       |       | 
 |                        |               |             |       |       | 
 |                        |               |             |       |       | 
