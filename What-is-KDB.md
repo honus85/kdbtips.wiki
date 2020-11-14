@@ -10,3 +10,5 @@ We can similarly envisage for on disk data, a block of column data on a disk, me
 This then also allows for more efficient serialisation of data because each column has the same type and hence you can enumerate the data far easier than a row, which containts multityped data.
 
 There is a common misconception that kdb is just a database. It is quite the opposite of a traditional database where sql is portrayed as a component of the database, however in the world of k, k came first then the database was a product of the language. 
+
+The Kx Systems webpage consists of very clear and detailed documentation, and they have purchased q for mortal which couple up being a very effective learning resource https://code.kx.com 
