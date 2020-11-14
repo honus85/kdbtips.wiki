@@ -5,6 +5,9 @@
 
 | SQL (x is table name)  | KDB/q long    | KDB/q short | Kdb/k | Notes |
 |------------------------|---------------|-------------|-------|-------|
-| `select * from x; `      | `select from x `| x           |       |       |
+| `select * from x; `      | `select from x `| `x`           |       |       |
 | `select count(*) from x` | `count x`       |             |       |       |
+| select c1 from x where y like '%xyz%'  |  select c1 from x where y like '*xyz*'              |             |       |       | 
+|                        |               |             |       |       | 
+|                        |               |             |       |       | 
 |                        |               |             |       |       | 
