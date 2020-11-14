@@ -4,7 +4,8 @@ Kx K language is in its fourth generation hence the language is known as k4. How
 
 q is the language built on top of k which provides more human/sql like syntax
 
-What makes kdb so fast is due to the nature of its column based data arrangement, that means column based operations do not need to load a full row into cache making it extremely efficient. In memory it is also vector based. 
+What makes kdb so fast is due to the nature of its column based data arrangement, that means column based operations do not need to load a full row into cache, but rather just loads the column that is required for calculation, making it extremely efficient. In memory it is also vector based. 
+We can similarly envisage for on disk data, a block of column data on a disk, means all the data is next to each other, rather than spread out in different blocks, meaning the actuator arm does not need to travel as far.
 
 This then also allows for more efficient serialisation of data because each column has the same type and hence you can enumerate the data far easier than a row, which containts multityped data.
 
